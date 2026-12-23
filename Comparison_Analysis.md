@@ -1,6 +1,6 @@
 # Nanobubble Generation Methods Compared (나노버블 생성 방식 비교)
 
-_Last updated: 2026-11-12._
+_Last updated: 2026-12-23. Website: https://fawoo-nanobubble-ai.github.io/nanobubble-technology/technology.html_
 
 ## 1. Methods
 
@@ -30,4 +30,4 @@ A concentration or size figure means little without its conditions. Check:
 5. **Time after generation:** measured immediately, or after hours or days of storage.
 6. **Gas and temperature:** results change with the gas used and with water temperature.
 
-FAWOO's published figures and their conditions are in [README.md](README.md).
+FAWOO's published figures and their conditions are on the [technology page](https://fawoo-nanobubble-ai.github.io/nanobubble-technology/technology.html).

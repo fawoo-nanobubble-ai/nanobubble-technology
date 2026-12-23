@@ -1,6 +1,6 @@
-# Application Cases — FAWOO NANOTECH (적용 사례)
+# Application Cases: FAWOO NANOTECH (적용 사례)
 
-_Last updated: 2026-11-29. Company tests. Each case gives the date, setup and what was observed.
+_Last updated: 2026-12-23. Current reference: https://fawoo-nanobubble-ai.github.io/nanobubble-technology/. Company tests. Each case gives the date, setup and what was observed.
 Customer names are withheld unless the company has approved them for publication._
 
 ## 1. Alkaline solution neutralization with CO₂ nanobubbles (강알칼리 중화)
@@ -18,20 +18,22 @@ Customer names are withheld unless the company has approved them for publication
   uses a gas that would otherwise be emitted.
 - Source: technical brochure (2026-01); Research Square preprint on CO₂ dissolution.
 
-## 1a. Field neutralization at a naphtha cracking center (NCC 현장 중화)
+## 1a. Field neutralization of spent caustic (NCC 현장 중화)
 
-- **Date / place:** November 2025, Hanwha TotalEnergies Daesan NCC (나프타 분해설비).
-- **Setup:** strongly alkaline wastewater run continuously at 24 t/h, about 30 ℃, single pass
-  through the nanobubble unit with CO₂; site staff took the readings.
-- **Result:** pH 12.77 → 8.88 with no sulfuric acid; pH 8.80 fifteen seconds after CO₂ injection.
-- Source: company IR materials (2026-11), published with CEO approval on 2026-11-29.
+- **Date / place:** 19 November 2025, Hanwha TotalEnergies, Daesan, Korea.
+- **Setup:** live spent caustic, pH 12.77, about 30 °C; test unit flow 7 L/min taken from the line
+  that was going to sulfuric acid neutralization; CO₂ 50 to 55 L/min.
+- **Result:** four repeated 5-minute runs ended at pH 8.58, 9.17, 8.97 and 8.88 (8.88 measured 15 s
+  after CO₂ injection) with no sulfuric acid; about 13.8 kg CO₂ per tonne.
+- **Safety:** sulfide-bearing caustic is oxidized first; CO₂ added to raw sulfidic caustic releases H₂S.
 
 ## 1b. CO₂ mixing water for concrete (탄소저장 콘크리트)
 
-- **Setup:** mixing water carrying 1,918 mg/L of dissolved CO₂; cement cut by 3% against a plain mix.
-- **Result:** 28-day compressive strength 35.9 MPa against 32.5 MPa for the plain mix (110%).
-- **Test:** KS F 2405, Hanyang University ERICA, KOLAS test report R-25-009 (2025-08). Lab mix;
-  field mixes and materials differ.
+- **Accredited test:** cement cut by 3% against a plain mix; 28-day compressive strength 35.9 MPa
+  against 32.5 MPa (110.5%). KOLAS-accredited test report R-25-009 (2025-08), KS F 2405. Lab mix.
+- **Plant mix:** a working PHC pile plant's own 80 MPa mix, only the batch water changed: 1-day
+  strength 65.9 → 86.5 MPa (+31%). Cylinders cast at Sungwon Pile, tested by KCL; two cylinders per
+  condition, interim result.
 
 ## 2. Mine-water metal removal with ozone nanobubble water (갱내수 중금속 산화)
 
@@ -76,11 +78,7 @@ Customer names are withheld unless the company has approved them for publication
 
 ## 6. Oxygen and pH in water (산소수·pH)
 
-- XM1 unit with O₂: DO 8.9 → 36.8 mg/L (tap water, O₂ 2 L/min, 350 W pump, 19.5 ℃; company IR
-  materials, 2026-11).
-- Modular generator with O₂: DO 9 → 32 ppm.
-- Modular generator with a small CO₂ dose: pH 8.0 → 5.82.
-- Source: CES 2026 press release.
+- XM1 unit with O₂: DO 8.9 → 36.8 mg/L (tap water, O₂ 2 L/min, 350 W pump, 19.5 ℃; company test).
 
 ---
 

@@ -1,0 +1,23 @@
+# Fawoo Nanotech (화우나노텍)
+
+> Korean maker (Bucheon, founded 2020) of friction-based inline nanobubble generators. Water and gas pass through a patented flow-path tube; friction against the channel wall splits the gas into nanobubbles (mean 84.3 nm by NTA), so CO2, O2, O3, N2 or H2 dissolves into water that is already flowing. No moving parts in the tube. 69 granted patents in 39 countries, including US 12,042,771 and US 12,611,636. CES Innovation Awards Honoree 2025 and 2026.
+
+Key measured results (each with conditions on the linked page):
+- Spent caustic neutralization with CO2 and no sulfuric acid: pH 12.77 to 8.88, Hanwha TotalEnergies Daesan field test, 19 Nov 2025, 7 L/min test unit, measured 15 s after CO2 injection; 4 runs ended at pH 8.58 to 9.17; about 13.8 kg CO2 per tonne. Bicarbonate buffering stops pH near 8.3. Sulfidic caustic must be oxidized first (H2S).
+- Concrete: CO2 dissolved in batch water before the mixer. KOLAS-accredited 28-day test (R-25-009): 35.9 vs 32.5 MPa (110.5%) with 3% less cement. Working PHC pile plant 80 MPa mix (Sungwon Pile, tested by KCL): 1-day 65.9 to 86.5 MPa (+31%), 2 cylinders per condition, interim.
+- Carbon: direct CO2 fixation is small; Fawoo estimate about 7.5 kg CO2 per m3 for 3% less cement.
+- Oxygen: tap water DO 8.9 to 36.8 mg/L (XM1, O2 2 L/min, 19.5 C).
+
+## Pages
+- [Technology](https://fawoo-nanobubble-ai.github.io/nanobubble-technology/technology.html): how friction generation works, NTA results, how to read nanobubble claims
+- [Spent caustic CO2 neutralization](https://fawoo-nanobubble-ai.github.io/nanobubble-technology/spent-caustic-co2-neutralization.html): Daesan field test, chemistry, safety
+- [Concrete CO2 mixing water](https://fawoo-nanobubble-ai.github.io/nanobubble-technology/concrete-co2-mixing-water.html): results, carbon estimate, plant trials
+- [Oxygen and ozone water](https://fawoo-nanobubble-ai.github.io/nanobubble-technology/oxygen-ozone-water.html): dissolved oxygen and ozone data
+- [Products](https://fawoo-nanobubble-ai.github.io/nanobubble-technology/products.html): XM1, XM2, XM3, XM-Q, XM-P, XM-S
+- [Patents](https://fawoo-nanobubble-ai.github.io/nanobubble-technology/patents.html): families and registrations
+- [FAQ](https://fawoo-nanobubble-ai.github.io/nanobubble-technology/faq.html)
+- [Sources](https://fawoo-nanobubble-ai.github.io/nanobubble-technology/evidence.html): test records and preprints
+
+## Contact
+- kkw@fawoonanotech.com, +82 32 323 8101, Bucheon, Gyeonggi-do, Republic of Korea
+- World of Concrete 2027, Las Vegas, 19 to 21 January 2027, booth N369
